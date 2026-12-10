@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lucid"
+  short_description: "Đọc mã, hiểu bản sửa và gỡ đúng bước đang vướng"
+  default_prompt: "Dùng $lucid giúp tôi hiểu đoạn này từ chỗ tôi đang vướng."
